@@ -50,4 +50,20 @@ public interface DishMapper {
      */
     @Delete("delete from  dish where id = #{id}")
     void deleteById(Long id);
+
+    /**
+     * 根据菜品ID集合批量删除菜品
+     * @param ids
+     */
+    void deleteByIds(List<Long> ids);
+
+    /**
+     * 动态条件查询菜品
+     * @param dish
+     * @return
+     */
+    List<Dish> list(Dish dish);
+
+    @Select("select a.* from dish a left join setmeal_dish b on a.id = b.dish_id where b.setmeal_id = #{setmealId}")
+    List<Dish> getBySetmealId(Long setmealId);
 }
