@@ -59,3 +59,7 @@ sky:
 #    we-chat-pay-cert-file-path: ${sky.wechat.private-key-file-path}
 #    notify-url: ${sky.wechat.notify-url}
 #    refund-notify-url: ${sky.wechat.refund-notify-url}
+  shop:
+    address: 湖南省湘潭市雨湖区湘潭经济技术开发区湘江路15号湖南软件职业技术大学(九华校区)
+  baidu:
+    ak: NyloFu3h6jDf7CWVMWDkeJpWB2pRwdAb

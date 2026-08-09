@@ -84,7 +84,7 @@ public class DishController {
      */
     @PostMapping("/status/{status}")
     @ApiOperation("菜品起售停售")
-    public Result startOrStop(@PathVariable Integer status, Long id) {
+    public Result startOrStop(@PathVariable Integer status,@RequestParam Long id) {
         log.info("菜品起售停售:{},{}", status, id);
         dishService.startOrStop(status, id);
         cleanChace("dish_*");
